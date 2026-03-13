@@ -4,7 +4,6 @@ import { Ionicons } from '@expo/vector-icons';
 import { usePhotos } from '../state/PhotoContext';
 import { computeStats } from '../services/statsService';
 import { formatOnlyDate } from '../utils/formatters';
-import SyncStatusCard from '../components/SyncStatusCard';
 
 const palette = {
   bleuProfond: '#243874',
